@@ -8,9 +8,7 @@ parent: User Guide
 
 # User Guide
 
-Documentation for using the Meshtastic Android and Desktop app.
-
----
+Documentation for using the Meshtastic Android, Desktop and web app.
 
 ## What's New in the Docs
 
@@ -20,25 +18,21 @@ Documentation for using the Meshtastic Android and Desktop app.
 Keep the last 5–8 entries and archive older ones by removing them.
 -->
 
-**June 2026** — [Help & In-App Docs](help-and-docs.md) — New page covering the in-app documentation browser, search, and the on-device Chirpy AI assistant.
+**November 2026** — [Home Screen Widget](widget.md) — A Telemetry widget shows one node's environment, air quality and power readings as tiles.
 
-**June 2026** — [Home Screen Widget](widget.md) — New page covering the Android home screen widget that shows your connected radio's local stats at a glance.
+**November 2026** — [MQTT](mqtt.md) — A root topic can use letters in any script, and the field names the rules that would make the node reject one.
 
-**June 2026** — [Discovery](discovery.md) — Added the Local Mesh Discovery scanner: a dedicated mode that cycles your radio through LoRa presets, dwells on each to collect packets, and ranks which preset works best at your location.
+**November 2026** — [Connections](connections.md) — A connect code can be scanned from the **Connect** tab or read from an NFC tag, and a PIN with a leading zero is ignored.
 
-**June 2026** — [Node Metrics](node-metrics.md) — Added Air Quality metrics (PM1.0, PM2.5, PM10, and CO₂ with severity color bands), a separate view from the BME680 IAQ reading.
+**November 2026** — [Connections](connections.md) — A node with no region opens a guided setup for its region, preset, name, and nearby meshes.
 
-**June 2026** — [Messages & Channels](messages-and-channels.md) — Added full-text message search within a conversation, with a result counter and previous/next navigation.
+**November 2026** — [Firmware Updates](firmware.md) — The firmware screen shows the nRF52 bootloader version a node reports, and an outdated bootloader can be upgraded over Bluetooth.
 
-**June 2026** — [Android Auto](android-auto.md) — New page covering Meshtastic in Android Auto.
+**November 2026** — [Messages & Channels](messages-and-channels.md) — **Share Channels** offers Replace or Add on the code itself, and an Add import shows how many channel slots are in use.
 
-**June 2026** — [App Functions](app-functions.md) — New page covering App Functions, which exposes app actions to the Android system AI on Google flavor builds.
+**November 2026** — [Node Metrics](node-metrics.md) — A traceroute request reads **Waiting for response**, **No Response**, or **Rate limited**, MQTT hops are marked, and environment readings chart one unit per chart.
 
-**May 2026** — [Translate the App](translate.md) — New page explaining how to contribute translations to the Meshtastic app via Crowdin.
-
-**May 2026** — [Units & Locale](units-and-locale.md) — New page explaining how the app automatically adapts temperatures, distances, speeds, and times to your device's regional settings.
-
-**May 2026** — [Signal Meter](signal-meter.md) — New page explaining how the LoRa signal quality meter works, why negative SNR values are normal, and how to interpret RSSI vs. SNR.
+**November 2026** — [Map & Waypoints](map-and-waypoints.md) — On an Android XR headset, a 3D terrain table shows the mesh with base map, contours, buildings, and links.
 
 <!-- WHATS_NEW_END -->
 
