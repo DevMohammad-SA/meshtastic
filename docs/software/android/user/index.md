@@ -8,9 +8,7 @@ parent: User Guide
 
 # User Guide
 
-Documentation for using the Meshtastic Android and Desktop app.
-
----
+Documentation for using the Meshtastic Android, Desktop and web app.
 
 ## What's New in the Docs
 
@@ -20,25 +18,21 @@ Documentation for using the Meshtastic Android and Desktop app.
 Keep the last 5–8 entries and archive older ones by removing them.
 -->
 
-**June 2026** — [Help & In-App Docs](help-and-docs.md) — New page covering the in-app documentation browser, search, and the on-device Chirpy AI assistant.
+**December 2026** — [Map & Waypoints](map-and-waypoints.md#3d-map-on-android-xr) — On an Android XR headset, tap a node on the terrain table for its card, set the table on a desk, and dock the map, a conversation or a node beside the app.
 
-**June 2026** — [Home Screen Widget](widget.md) — New page covering the Android home screen widget that shows your connected radio's local stats at a glance.
+**December 2026** — [Desktop App](desktop.md) — The map, a conversation or a node opens in its own window, and boards can be pinned on top of other apps.
 
-**June 2026** — [Discovery](discovery.md) — Added the Local Mesh Discovery scanner: a dedicated mode that cycles your radio through LoRa presets, dwells on each to collect packets, and ranks which preset works best at your location.
+**December 2026** — [Notifications](notifications.md) — New nodes share one notification that alerts at most once every 15 minutes.
 
-**June 2026** — [Node Metrics](node-metrics.md) — Added Air Quality metrics (PM1.0, PM2.5, PM10, and CO₂ with severity color bands), a separate view from the BME680 IAQ reading.
+**December 2026** — [Messages & Channels](messages-and-channels.md) — **Mute on radio** in the channel editor silences a channel on the radio and in every app connected to it, except for critical alerts and messages that mention you. The radio also still sounds its bell alerts.
 
-**June 2026** — [Messages & Channels](messages-and-channels.md) — Added full-text message search within a conversation, with a result counter and previous/next navigation.
+**December 2026** — [Map & Waypoints](map-and-waypoints.md) — the map's AR button opens the camera mesh view and, on phones that support it, **View on a table**, which puts the terrain table on the camera, with line of sight between two nodes and a relay planner; the web app has the map, map layers and the Site Planner.
 
-**June 2026** — [Android Auto](android-auto.md) — New page covering Meshtastic in Android Auto.
+**December 2026** — [Getting Started](onboarding.md) — The app works on Google TV with only the remote.
 
-**June 2026** — [App Functions](app-functions.md) — New page covering App Functions, which exposes app actions to the Android system AI on Google flavor builds.
+**December 2026** — [Nodes](nodes.md) — **Print label** also prints on a Niimbot B1, as a card on 50 mm wide labels 30 or 80 mm long, or on 50 mm round labels.
 
-**May 2026** — [Translate the App](translate.md) — New page explaining how to contribute translations to the Meshtastic app via Crowdin.
-
-**May 2026** — [Units & Locale](units-and-locale.md) — New page explaining how the app automatically adapts temperatures, distances, speeds, and times to your device's regional settings.
-
-**May 2026** — [Signal Meter](signal-meter.md) — New page explaining how the LoRa signal quality meter works, why negative SNR values are normal, and how to interpret RSSI vs. SNR.
+**December 2026** — [Node Metrics](node-metrics.md) — VOC and NOx index readings from Sensirion sensors show as cards and chart series, and the AQI, VOC, NOx and IAQ tiles draw the value on a gradient bar.
 
 <!-- WHATS_NEW_END -->
 
